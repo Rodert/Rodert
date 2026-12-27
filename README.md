@@ -10,7 +10,7 @@
 
 **从技术出发，创造产品，也创造价值。**
 
-**全网 25 万+ 开发者关注 · 250K+ Followers Across Platforms**
+**全网 35 万+ 开发者关注 · 350K+ Followers Across Platforms**
 
 [![Total Stars](https://img.shields.io/badge/Total%20Stars-841-f5b301?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rodert?tab=repositories)
 [![Website](https://img.shields.io/badge/Website-javapub.net.cn-0969da?style=for-the-badge)](https://javapub.net.cn/)
