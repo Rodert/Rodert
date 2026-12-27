@@ -20,7 +20,7 @@
 
 ## 关于 / About
 
-- 软件开发者、开源作者与技术内容创作者，全网累计 25 万+ 关注者。<br>
+- 软件开发者、开源作者与技术内容创作者，全网累计 35 万+ 关注者。<br>
   Software developer, open-source creator, and tech content creator with 250K+ followers across platforms.
 - 持续参与软件产品、开发者工具与开源项目建设，拥有从后端服务、Web、小程序到 macOS 应用的跨端开发实践，并长期探索技术如何真正转化为产品与商业价值。<br>
   Building software products, developer tools, and open-source projects across backend services, Web, Mini Programs, and macOS, while exploring how technology becomes sustainable product and business value.
